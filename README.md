@@ -1,81 +1,119 @@
-# AMIYA8597.github.io
+# Amiya Chowdhury — Personal Portfolio
 
-This is my portfolio created using HTML, CSS, JavaScript which includes my projects, github data , skills and brief details of my coding journey.
+<p align="center">
+  <img src="./images/Amiya-image.jpg" alt="Amiya Chowdhury" width="150" />
+</p>
 
-## TestCases
-- ✅ Submitted link is a github.io link - 1 mark.
-- ✅ Basic components (navbar, about, skills, projects, contact) present with respective IDs - 1 mark.
-- ✅ Navbar contains required elements with respective IDs - 1 mark.
-- ✅ Elements of the navbar are linked to the respective sections  - 5 marks.
-- ✅ Name is present - 1 mark.
-- ✅ Formal introduction is present - 1 mark.
-- ✅ About section is titled - 1 marks.
-- ✅ Professional photo is present - 1 marks.
-- ✅ Minimum of 4 samples of projects are present - 2 marks.
-- ✅ All project cards have an image, title, deployed link, repository link - 4 marks.
-- ✅ Each skills card has the corresponding image and name - 1 mark.
-- ✅ Links to GitHub and LinkedIn profiles are present - 2 marks.
-- ✅ Phone number is present - 1 mark.
-- ✅ Email address is present - 1 mark.
-- ✅ Resume buttons are present in the Resume section and the Home/About section - 2 marks.
-- ✅ Clicking on the resume button in the Resume section opens the link in a new tab and downloads the resume in PDF format - 2 marks.
-- ✅ Clicking on the resume button in the Home/About section section opens the link in a new tab and downloads the resume in PDF format - 2 marks.
-- ✅ GitHub calendar heatmap is present - 1 mark.
-- ✅ GitHub streak stats are present - 1 mark.
-- ✅ GitHub top languages card is present - 1 mark.
-- ✅ GitHub stats card is present - 1 mark.
-- ✅ Checked tech words in user about section - 1 mark.
+<h2 align="center">
+  AI/ML Engineer • Generative AI • Backend • DevOps • Systems • Blockchain
+</h2>
+
+<p align="center">
+  <strong>M.Tech Computer Science and Engineering | NIT Rourkela</strong>
+</p>
+
+<p align="center">
+  A modern developer portfolio showcasing my technical skills, projects,
+  GitHub activity, professional background, and engineering interests.
+</p>
 
 ---
-## Problem Statement and Instructions:-
- ### Create a portfolio with the following components using the following attributes:
- - Navbar : id="nav-menu"
- - Home section : id="home"
- - About section : id="about" class="about section"
- - Skills section : id="skills"
- - Projects section : id="projects"
-Contact section : id="contact" 
-### The elements within the navbar linked to the above 4 sections should have the following.
- - Element linked to Home section : class="nav-link home"
- - Element linked to About section : class="nav-link about"
- - Element linked to Skills section : class="nav-link skills"
- - Element linked to Projects section : class="nav-link projects"
- - Element linked to Contact section : class="nav-link contact"
- - Element linked to Resume : class="nav-link resume"
- - The following must be present within elements with the respective IDs:
- - Name : id="user-detail-name"
- - Formal introduction : id="user-detail-intro"
- - Contact elements must have the following IDs:
- - GitHub profile link : id="contact-github"
- - LinkedIn profile link : id="contact-linkedin"
- - Phone number : id="contact-phone"
- - Email address : id="contact-email"
- - The image linking your professional photo must have class="home-img"
- - Each project card in the Projects section should have class="project-card" and the following:
- - Image of the project
- - Title : class="project-title"
- - Description : class="project-description"
- - Tech stack used : class="project-tech-stack"
- - Link to GitHub repository : class="project-github-link"
- - Deployed link or video link : class="project-deployed-link"
- - Each skills card in the Skills section should have class="skills-card" and the following:
- - Image : class="skills-card-img"
- - Name : class="skills-card-name"
- - There must be two buttons for resume. Clicking on them should open the resume in a new tab and download it as a PDF. They must have the following IDs:
- - For the button in the Resume section : id="resume-button-1"
- - For the button in the Home/About section : id="resume-button-2"
- - If you're using anchor elements for the resume buttons, they must have the following IDs:
- - For the button in the Resume section : id="resume-link-1"
- - For the button in the Home/About section : id="resume-link-2"
- - For the GitHub calendar: class="react-activity-calendar" (the class is automatically included if you're using the react-github-calendar npm package)
- - The GitHub statistics images must have the following IDs:
- - GitHub streak stats : id="github-streak-stats" [Link to refer : https://github-readme-streak-stats.herokuapp.com/demo/]
- - GitHub top languages : id="github-top-langs" [Link to refer : https://github.com/anuraghazra/github-readme-stats]
- - GitHub stats card : id="github-stats-card" [Link to refer : https://github.com/anuraghazra/github-readme-stats]
- - Do not repeat any of the above class names and ID names for any other element.
-### General guidelines
-- The system on cp.masaischool.com may take between 1-20 minutes for responding,
-so we request you to read the problem carefully and debug it before itself
-we also request you not just submit it last minute
-try to keep one submission at a time
-# AMIYA8597.github.io
+
+## 👋 About Me
+
+I am **Amiya Chowdhury**, an M.Tech Computer Science and Engineering student at **NIT Rourkela**, currently building my career around **Artificial Intelligence, Machine Learning, Generative AI, Backend Development, DevOps, Systems Engineering, Software Engineering, and Blockchain/Web3**.
+
+My earlier development experience includes **Blockchain and Web3**, particularly Solidity, smart contracts, Ethereum/EVM ecosystems, DeFi, NFTs, decentralized applications, and Web3 integrations.
+
+My current career direction is broader and strongly focused on modern software and AI engineering.
+
+I am particularly interested in:
+
+- Artificial Intelligence and Machine Learning
+- Generative AI and LLM applications
+- Retrieval-Augmented Generation (RAG)
+- AI agents and intelligent automation
+- Python-based data and ML workflows
+- Backend APIs and application architecture
+- Databases and distributed application concepts
+- Linux, Docker, CI/CD, and DevOps
+- Systems-oriented software engineering
+- Blockchain and Web3 applications
+
+I am actively looking for **internships, fresher opportunities, full-time roles, and challenging engineering projects** where I can contribute to real-world products and continue developing strong production-oriented engineering skills.
+
+---
+
+## 🎯 Current Career Focus
+
+| Area | Focus |
+|---|---|
+| 🤖 AI/ML | Machine Learning, Deep Learning, NLP, Python, data processing |
+| 🧠 Generative AI | LLMs, RAG, embeddings, vector search, AI agents |
+| ⚙️ Backend | REST APIs, application architecture, databases, integrations |
+| 🚀 DevOps | Git, GitHub, Linux, Docker, CI/CD, deployment workflows |
+| 🖥️ Systems | Scalability, reliability, performance, distributed systems concepts |
+| 💻 Software Engineering | Full-stack development, APIs, databases, engineering workflows |
+| ⛓️ Blockchain/Web3 | Solidity, smart contracts, Ethereum/EVM, DeFi, NFTs |
+
+---
+
+## 🌐 Portfolio
+
+This repository contains my personal portfolio website:
+
+**AMIYA8597.github.io**
+
+The portfolio presents:
+
+- Professional introduction
+- Current career focus
+- Technical skills
+- Software and Web3 projects
+- GitHub statistics
+- GitHub contribution calendar
+- Professional contact information
+- Resume access
+- GitHub and LinkedIn profiles
+
+---
+
+## ✨ Portfolio Features
+
+### 🧭 Navigation
+
+The portfolio provides a responsive navigation system with direct links to:
+
+- Home
+- About
+- Skills
+- Projects
+- Contact
+- Resume
+
+### 🏠 Home Section
+
+The home section provides an immediate professional introduction.
+
+It includes:
+
+- My name
+- Professional profile image
+- Current career positioning
+- AI/ML and Generative AI focus
+- Backend and DevOps interests
+- Systems engineering interests
+- Blockchain/Web3 background
+
+The professional role is displayed using a JavaScript typewriter animation.
+
+Current role sequence:
+
+```text
+AI/ML Engineer
+Generative AI Engineer
+Backend Developer
+DevOps Engineer
+Systems Engineer
+Software Engineer
+Blockchain Developer
