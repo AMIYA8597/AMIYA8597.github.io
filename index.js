@@ -276,7 +276,7 @@ if (
  */
 
 const resumeURL =
-  "https://drive.google.com/file/d/1sPcuphfmm-LoYzzeFosiDeCrqaMQP5AE/view?usp=share_link";
+  "https://drive.google.com/file/d/1f_vSIJBhUqR5BAfqCO0H_nY-CVT5YA8-/view?usp=sharing";
 
 
 /*

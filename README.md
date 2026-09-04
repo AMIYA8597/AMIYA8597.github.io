@@ -847,7 +847,7 @@ My resume is available through the portfolio.
 
 ### Resume Google Drive Link
 
-[https://drive.google.com/file/d/1sPcuphfmm-LoYzzeFosiDeCrqaMQP5AE/view?usp=share_link](https://drive.google.com/file/d/1sPcuphfmm-LoYzzeFosiDeCrqaMQP5AE/view?usp=share_link)
+[https://drive.google.com/file/d/1f_vSIJBhUqR5BAfqCO0H_nY-CVT5YA8-/view](https://drive.google.com/file/d/1f_vSIJBhUqR5BAfqCO0H_nY-CVT5YA8-/view)
 
 ---
 
@@ -859,7 +859,7 @@ My resume is available through the portfolio.
 | 💻 GitHub    | [https://github.com/AMIYA8597](https://github.com/AMIYA8597)                                                                                                                   |
 | 💼 LinkedIn  | [https://www.linkedin.com/in/amiya-chowdhury-nit-rkl/](https://www.linkedin.com/in/amiya-chowdhury-nit-rkl/)                                                                   |
 | 📧 Email     | mailto:amiyachowdhury04@gmail.com                                                                                                                                              |
-| 📄 Resume    | [https://drive.google.com/file/d/1sPcuphfmm-LoYzzeFosiDeCrqaMQP5AE/view?usp=share_link](https://drive.google.com/file/d/1sPcuphfmm-LoYzzeFosiDeCrqaMQP5AE/view?usp=share_link) |
+| 📄 Resume    | [https://drive.google.com/file/d/1f_vSIJBhUqR5BAfqCO0H_nY-CVT5YA8-/view?usp=share_link](https://drive.google.com/file/d/1f_vSIJBhUqR5BAfqCO0H_nY-CVT5YA8-/view?usp=share_link) |
 
 ---
 
@@ -1460,7 +1460,7 @@ and you are looking for someone interested in **AI/ML, Generative AI, Backend En
 
 ### 📄 Resume
 
-**[https://drive.google.com/file/d/1sPcuphfmm-LoYzzeFosiDeCrqaMQP5AE/view?usp=share_link](https://drive.google.com/file/d/1sPcuphfmm-LoYzzeFosiDeCrqaMQP5AE/view?usp=share_link)**
+**[https://drive.google.com/file/d/1f_vSIJBhUqR5BAfqCO0H_nY-CVT5YA8-/view?usp=share_link](https://drive.google.com/file/d/1f_vSIJBhUqR5BAfqCO0H_nY-CVT5YA8-/view?usp=share_link)**
 
 ---
 
